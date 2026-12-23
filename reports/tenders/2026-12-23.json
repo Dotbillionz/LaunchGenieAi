@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:29:12.955Z",
+  "generatedAt": "2026-12-23T16:05:15.983Z",
   "summary": {
     "totalSources": 6,
     "totalOpportunities": 6,
@@ -46,7 +46,7 @@
       "region": "EU",
       "location": "Italy",
       "estimatedValue": 1600000,
-      "deadline": "2027-01-07T13:29:12.954Z",
+      "deadline": "2027-01-07T16:05:15.982Z",
       "sectorTags": [
         "import export",
         "fintech",
@@ -125,7 +125,7 @@
       "region": "Italy",
       "location": "Rome",
       "estimatedValue": 920000,
-      "deadline": "2027-01-03T13:29:12.954Z",
+      "deadline": "2027-01-03T16:05:15.982Z",
       "sectorTags": [
         "logistics",
         "trucking",
@@ -207,7 +207,7 @@
       "region": "Italy",
       "location": "Florence",
       "estimatedValue": 380000,
-      "deadline": "2026-12-31T13:29:12.955Z",
+      "deadline": "2026-12-31T16:05:15.982Z",
       "sectorTags": [
         "cloud",
         "cybersecurity",
@@ -283,7 +283,7 @@
       "region": "Tuscany",
       "location": "Tuscany",
       "estimatedValue": 540000,
-      "deadline": "2026-12-29T13:29:12.955Z",
+      "deadline": "2026-12-29T16:05:15.982Z",
       "sectorTags": [
         "logistics",
         "trucking",
@@ -361,7 +361,7 @@
       "region": "Italy",
       "location": "Online / Italy",
       "estimatedValue": 240000,
-      "deadline": "2026-12-27T13:29:12.955Z",
+      "deadline": "2026-12-27T16:05:15.982Z",
       "sectorTags": [
         "fintech",
         "consulting",
@@ -436,7 +436,7 @@
       "region": "Tuscany",
       "location": "Fucecchio",
       "estimatedValue": 310000,
-      "deadline": "2026-12-28T13:29:12.955Z",
+      "deadline": "2026-12-28T16:05:15.983Z",
       "sectorTags": [
         "drilling",
         "boring",
